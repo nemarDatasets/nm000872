@@ -79,3 +79,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - One of the 35 oxy4 files (couple 24) is left out: 93 samples (9.3 s), 68% of its measured values are the OxySoft no-data value 19265 and 63 of 93 samples have every measured pair missing (no usable recording).
 - OxySoft no-data value 19265 inside measured pairs is written as NaN (missing samples); count per file in the conversion notes. Evidence from the data: the neighbouring counts 19264/19266 never occur in measured pairs of any of the 35 files, while 19265 occurs in runs of up to 7,773 samples.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_xd9zr7hh3z/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 100% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout VARIES, 5 outlier recordings.
+- sourcedata/paper/10.1016_j.isci.2024.108796.pdf: open-access PDF of the paper (CC-BY).

@@ -1,0 +1,1739 @@
+{
+  "id": "mendeley_xd9zr7hh3z",
+  "cid": "mendeley:xd9zr7hh3z",
+  "format": "table",
+  "formats_seen": {
+    "table": 34,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 34,
+  "recordings": [
+    {
+      "bids": "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 11660,
+      "n_times_out": 11660,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11660,
+      "mne_n_ch": 92,
+      "notes": [
+        "20934 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 11660 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1129.6,
+      "events_min_onset_s": 485.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1166.0,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p002/nirs/sub-p002_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 12164,
+      "n_times_out": 12164,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12164,
+      "mne_n_ch": 92,
+      "notes": [
+        "185002 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 74 of 12164 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 710.4,
+      "events_min_onset_s": 17.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1216.4,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p003/nirs/sub-p003_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 12665,
+      "n_times_out": 12665,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12665,
+      "mne_n_ch": 92,
+      "notes": [
+        "75026 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 12665 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1212.8,
+      "events_min_onset_s": 542.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1266.5,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p004/nirs/sub-p004_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 9194,
+      "n_times_out": 9194,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9194,
+      "mne_n_ch": 92,
+      "notes": [
+        "943 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 9194 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 901.5,
+      "events_min_onset_s": 236.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 919.4,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p005/nirs/sub-p005_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 8107,
+      "n_times_out": 8107,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8107,
+      "mne_n_ch": 92,
+      "notes": [
+        "313 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 8107 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 774.7,
+      "events_min_onset_s": 176.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 810.7,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p006/nirs/sub-p006_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 11834,
+      "n_times_out": 11834,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 9,
+      "events_out": 9,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11834,
+      "mne_n_ch": 92,
+      "notes": [
+        "72665 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 11834 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 9,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 9,
+      "events_tsv": 9,
+      "events_max_onset_s": 742.5,
+      "events_min_onset_s": 9.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1183.4,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p007/nirs/sub-p007_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 10152,
+      "n_times_out": 10152,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 10152,
+      "mne_n_ch": 92,
+      "notes": [
+        "377 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 10152 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 974.9,
+      "events_min_onset_s": 241.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1015.2,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p008/nirs/sub-p008_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 9433,
+      "n_times_out": 9433,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9433,
+      "mne_n_ch": 92,
+      "notes": [
+        "9177 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 9433 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 899.3,
+      "events_min_onset_s": 325.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 943.3,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p009/nirs/sub-p009_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 7757,
+      "n_times_out": 7757,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7757,
+      "mne_n_ch": 92,
+      "notes": [
+        "72204 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 2 of 7757 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 722.6,
+      "events_min_onset_s": 7.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 775.7,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p010/nirs/sub-p010_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 12219,
+      "n_times_out": 12219,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12219,
+      "mne_n_ch": 92,
+      "notes": [
+        "3477 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 5 of 12219 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 600.0,
+      "events_min_onset_s": 1.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1221.9,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p011/nirs/sub-p011_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 6439,
+      "n_times_out": 6439,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6439,
+      "mne_n_ch": 92,
+      "notes": [
+        "77375 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 6439 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 610.0,
+      "events_min_onset_s": 6.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 643.9,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p012/nirs/sub-p012_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 6052,
+      "n_times_out": 6052,
+      "n_ch_src": 88,
+      "n_ch_out": 88,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6052,
+      "mne_n_ch": 88,
+      "notes": [
+        "2 receiver/laser pair(s) hold one constant value over all 6052 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "33732 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 2 of 6052 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 1
+      },
+      "events_from": "reader_stim",
+      "events_expected": 7,
+      "events_tsv": 7,
+      "events_max_onset_s": 368.1,
+      "events_min_onset_s": 60.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 605.2,
+      "pos_dim": 0,
+      "n_channels": 88,
+      "types": {
+        "NIRSCWAMPLITUDE": 88
+      }
+    },
+    {
+      "bids": "sub-p013/nirs/sub-p013_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 7287,
+      "n_times_out": 7287,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7287,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 7287 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "125725 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 7287 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 694.6,
+      "events_min_onset_s": 227.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 728.7,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p014/nirs/sub-p014_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 11078,
+      "n_times_out": 11078,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11078,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 11078 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "41785 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 11078 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1036.9,
+      "events_min_onset_s": 595.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1107.8,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p015/nirs/sub-p015_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 14750,
+      "n_times_out": 14750,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14750,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 14750 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "49065 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 14750 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1416.3,
+      "events_min_onset_s": 821.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1475.0,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p016/nirs/sub-p016_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 7627,
+      "n_times_out": 7627,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7627,
+      "mne_n_ch": 92,
+      "notes": [
+        "1992 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 7627 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 702.7,
+      "events_min_onset_s": 160.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 762.7,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p017/nirs/sub-p017_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 24423,
+      "n_times_out": 24423,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 24423,
+      "mne_n_ch": 92,
+      "notes": [
+        "142724 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 24423 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 2379.9,
+      "events_min_onset_s": 1923.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 2442.3,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p018/nirs/sub-p018_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 6906,
+      "n_times_out": 6906,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6906,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 6906 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "3323 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 6906 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 615.8,
+      "events_min_onset_s": 136.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 690.6,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p019/nirs/sub-p019_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 12088,
+      "n_times_out": 12088,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12088,
+      "mne_n_ch": 92,
+      "notes": [
+        "18736 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 12088 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1115.0,
+      "events_min_onset_s": 612.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1208.8,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p020/nirs/sub-p020_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 6966,
+      "n_times_out": 6966,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6966,
+      "mne_n_ch": 92,
+      "notes": [
+        "85 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 6966 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 527.2,
+      "events_min_onset_s": 36.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 696.6,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p021/nirs/sub-p021_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 17336,
+      "n_times_out": 17336,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17336,
+      "mne_n_ch": 92,
+      "notes": [
+        "87899 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 17336 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1536.7,
+      "events_min_onset_s": 1067.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1733.6,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p022/nirs/sub-p022_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 19415,
+      "n_times_out": 19415,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 19415,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 19415 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "61718 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 19415 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1789.0,
+      "events_min_onset_s": 1227.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1941.5,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p023/nirs/sub-p023_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 9005,
+      "n_times_out": 9005,
+      "n_ch_src": 88,
+      "n_ch_out": 88,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9005,
+      "mne_n_ch": 88,
+      "notes": [
+        "2 receiver/laser value(s) whose partner laser of the same source is not measured are left out (a channel needs both wavelengths)",
+        "1 receiver/laser pair(s) hold one constant value over all 9005 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "15870 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 9005 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 730.6,
+      "events_min_onset_s": 259.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 900.5,
+      "pos_dim": 0,
+      "n_channels": 88,
+      "types": {
+        "NIRSCWAMPLITUDE": 88
+      }
+    },
+    {
+      "bids": "sub-p024/nirs/sub-p024_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 18045,
+      "n_times_out": 18045,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 18045,
+      "mne_n_ch": 92,
+      "notes": [
+        "56349 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 18045 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1729.4,
+      "events_min_onset_s": 1200.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1804.5,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p025/nirs/sub-p025_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 7474,
+      "n_times_out": 7474,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7474,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 7474 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "31270 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 7474 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 487.1,
+      "events_min_onset_s": 15.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 747.4,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p026/nirs/sub-p026_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 7222,
+      "n_times_out": 7222,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7222,
+      "mne_n_ch": 92,
+      "notes": [
+        "92 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 7222 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 634.5,
+      "events_min_onset_s": 6.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 722.2,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p027/nirs/sub-p027_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 9246,
+      "n_times_out": 9246,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9246,
+      "mne_n_ch": 92,
+      "notes": [
+        "3307 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 9246 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 773.7,
+      "events_min_onset_s": 270.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 924.6,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p028/nirs/sub-p028_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 10714,
+      "n_times_out": 10714,
+      "n_ch_src": 88,
+      "n_ch_out": 88,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 10714,
+      "mne_n_ch": 88,
+      "notes": [
+        "2 receiver/laser value(s) whose partner laser of the same source is not measured are left out (a channel needs both wavelengths)",
+        "2 receiver/laser pair(s) hold one constant value over all 10714 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "7573 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 10714 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 993.0,
+      "events_min_onset_s": 491.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1071.4,
+      "pos_dim": 0,
+      "n_channels": 88,
+      "types": {
+        "NIRSCWAMPLITUDE": 88
+      }
+    },
+    {
+      "bids": "sub-p029/nirs/sub-p029_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 13411,
+      "n_times_out": 13411,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13411,
+      "mne_n_ch": 92,
+      "notes": [
+        "44448 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 13411 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1163.4,
+      "events_min_onset_s": 618.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1341.1,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p030/nirs/sub-p030_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 11564,
+      "n_times_out": 11564,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11564,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 11564 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "53854 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 11564 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 982.6,
+      "events_min_onset_s": 448.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1156.4,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p031/nirs/sub-p031_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 14525,
+      "n_times_out": 14525,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14525,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 14525 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "49050 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 14525 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 1269.0,
+      "events_min_onset_s": 671.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1452.5,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p032/nirs/sub-p032_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 8806,
+      "n_times_out": 8806,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8806,
+      "mne_n_ch": 92,
+      "notes": [
+        "216 receiver/laser pair(s) hold one constant value over all 8806 samples (not measured; OxySoft wrote no fill value) and are not written",
+        "1335 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 8806 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.20); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 694.4,
+      "events_min_onset_s": 117.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 880.6,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p033/nirs/sub-p033_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 6587,
+      "n_times_out": 6587,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6587,
+      "mne_n_ch": 92,
+      "notes": [
+        "934 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 6587 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 583.4,
+      "events_min_onset_s": 136.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 658.7,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    },
+    {
+      "bids": "sub-p034/nirs/sub-p034_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "oxy4"
+      ],
+      "n_times_src": 5083,
+      "n_times_out": 5083,
+      "n_ch_src": 92,
+      "n_ch_out": 92,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5083,
+      "mne_n_ch": 92,
+      "notes": [
+        "10682 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 5083 samples have every measured pair missing",
+        "Artinis oxy4 (Oxysoft version 3.2.27); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0] nm)"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 8,
+      "events_tsv": 8,
+      "events_max_onset_s": 481.7,
+      "events_min_onset_s": 35.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 508.3,
+      "pos_dim": 0,
+      "n_channels": 92,
+      "types": {
+        "NIRSCWAMPLITUDE": 92
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "auto:stem": 34
+  },
+  "subjects": 34,
+  "subjects_census": "unknown",
+  "subjects_expected": null,
+  "events_beyond_recording_ok": [],
+  "hours": 10.201,
+  "n_ok": 34,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 54.7,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "paper"
+    },
+    "sampling_frequency": {
+      "value": 10.0,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "Artinis Brite23 (two devices per file, one per dyad member)",
+      "confidence": "paper"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "per sample: uint32 counter, per device [rx][laser] uint16, then 8 ADC float32",
+      "confidence": "stated"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 35,
+        "dpf": "per file, per device (header DPF, e.g. 5.76/5.88)"
+      },
+      "confidence": "paper"
+    }
+  }
+}

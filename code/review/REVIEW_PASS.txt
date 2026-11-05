@@ -1,0 +1,1 @@
+2026-11-05T20:48:18Z goal300-backlog facts tree: FACTSCHECK_OK, reader review l9/review_readers_facts.md P1-1 checked against the data (goal300/backlog/diag/oxy4.json: 19265 = no-data value, kept as NaN with a note), load LOAD_OK

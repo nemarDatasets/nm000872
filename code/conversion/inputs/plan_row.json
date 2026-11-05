@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_xd9zr7hh3z",
+ "cid": "mendeley:xd9zr7hh3z",
+ "decision": "convert",
+ "reason": "",
+ "family": "artinis",
+ "fam_order": "5",
+ "hours": "unknown",
+ "participants": "unknown",
+ "format": "artinis; generic:txt",
+ "device": "Artinis",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.26",
+ "n_files": "6",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/xd9zr7hh3z",
+ "title": "Carry over effects of synchronization"
+}

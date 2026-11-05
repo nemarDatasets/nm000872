@@ -1,0 +1,19 @@
+# Quality checks of this copy (enrich lane, qc.py)
+
+## Units (units.json)
+
+- Verdict: OK (34 of 34 recordings read).
+- raw: NOTE in 34 recordings; declared units channels.tsv {"n/a": 3116}, SNIRF {"none": 3116}; median channel SD 466.861; 100% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive); 20% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)
+- Sampling: sidecar SamplingFrequency {"10.0": 34}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 34}.
+- Events: 272 events in 34 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
+- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+
+## Channels (channels.json, recordings.tsv, PNG)
+
+- Channels per recording: {"88": 3, "92": 31}; subjects 34; recordings per subject {"1": 34}.
+- Sources used {"22": 34}, detectors used {"14": 34}, S-D pairs {"44": 3, "46": 31}, wavelengths {"760,850": 34}.
+- Channel types: {"raw": 3116}; short channels (pairs per recording): {"0": 34} ({"3D distance < 15 mm": 34}).
+- Layout: VARIES (4 layouts, main layout in 0.912 of recordings): 4 channel layouts; main layout in 91% of recordings; 3 recordings differ (3 with another channel count); 0 subjects have >1 layout; 2 different channel-type mixes across recordings.
+- Signal: {"n_channels_total": 3116, "pct_channels_flat_gt50": 7.959, "pct_channels_nan_gt50": 1.99, "pct_channels_saturated_gt5": 11.585, "sci_median_of_recordings": 0.93748, "cardiac_frac_median_of_recordings": 0.0477011}.
+- Outliers: 5 recordings, 2 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).
+- cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only).
