@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Markus, Andrey": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/xd9zr7hh3z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.isci.2024.108796",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000872",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000872",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Carry-over effects of inter-brain synchronization in interacting dyads (Shamay-Tsoory et al. 2024)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "313 MB (35 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Hyperscanning fNIRS recordings from interacting dyads, acquired with two Artinis Brite23 devices (one per dyad member) in a single OxySoft recording. The data accompany a study on post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This copy converts 34 dyad recordings (about 10.2 hours) from the original Mendeley Data release to BIDS-NIRS (SNIRF), keeping the raw continuous-wave amplitude signals.",
+  "methods_description": "Dyadic fNIRS recordings were acquired with two Artinis Brite23 devices in one OxySoft file. Exported signal tables were converted to SNIRF 1.1 as continuous-wave amplitude channels, with event markers written as stim groups. No filtering, resampling, or rescaling was applied. OxySoft no-data values were written as NaN.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "inter-brain synchronization"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "neuroplasticity"
+    },
+    {
+      "term": "dyads"
+    }
+  ],
+  "source_hash": "bc32735c74c7806b72d18612032c5dffddf5010f5ef8b5af7c10b148777d828b"
+}
