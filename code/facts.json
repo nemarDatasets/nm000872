@@ -1,0 +1,59 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "paper",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML (STAR Methods > fNIRS data acquisition)",
+      "quote": "Each channel was configured to operate at wavelengths of 760 and 850 nm",
+      "note": "file laser tables (stated) give measured values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0]; each maps within 10 nm to 760/850. Set as reader_kw nominal_wavelengths_nm so all files share one nominal pair (reader default would give 756/850)"
+    },
+    "sampling_frequency": {
+      "value": 10.0,
+      "confidence": "stated",
+      "source": "every .oxy4 header <SampleRate>",
+      "quote": "SampleRate 10",
+      "note": "paper agrees: \"at a rate of 10 samples/second\" (PMC10825012)"
+    },
+    "device": {
+      "value": "Artinis Brite23 (two devices per file, one per dyad member)",
+      "confidence": "paper",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML",
+      "quote": "Each participant was fitted with a Brite23 fNIRS system from Artinis Medical Systems",
+      "note": "files: 2 <Device> entries (type 3) per file; {'Oxysoft version 3.2.27': 26, 'Oxysoft version 3.2.20': 9}"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
+      "confidence": "stated",
+      "source": "scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "quote": "oxy4 record = uint32 counter + per-device [rx][laser] uint16 + nADC float32",
+      "note": "channels per file {92: 31, 90: 2, 88: 2}: 92 = 2 devices x 23 channels x 2 wavelengths"
+    },
+    "layout": {
+      "value": "per sample: uint32 counter, per device [rx][laser] uint16, then 8 ADC float32",
+      "confidence": "stated",
+      "source": "a release file (.md)",
+      "quote": "nRx 14, nTx 44 (totals over 2 devices), nADC 8"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 35,
+        "dpf": "per file, per device (header DPF, e.g. 5.76/5.88)"
+      },
+      "confidence": "paper",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML",
+      "quote": "at a distance of 35 mm",
+      "note": "DPF values stated in the file headers"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

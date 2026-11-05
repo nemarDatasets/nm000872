@@ -1,0 +1,59 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 92,
+  "NIRSSourceOptodeCount": 22,
+  "NIRSDetectorOptodeCount": 14,
+  "RecordingDuration": 658.7,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760.0,
+        850.0
+      ],
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML (STAR Methods > fNIRS data acquisition)",
+      "Quote": "Each channel was configured to operate at wavelengths of 760 and 850 nm",
+      "Note": "file laser tables (stated) give measured values [750.0, 751.0, 752.0, 760.0, 842.0, 846.0, 847.0, 848.0, 850.0, 851.0]; each maps within 10 nm to 760/850. Set as reader_kw nominal_wavelengths_nm so all files share one nominal pair (reader default would give 756/850)"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "every .oxy4 header <SampleRate>",
+      "Quote": "SampleRate 10",
+      "Note": "paper agrees: \"at a rate of 10 samples/second\" (PMC10825012)"
+    },
+    "device": {
+      "Value": "Artinis Brite23 (two devices per file, one per dyad member)",
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML",
+      "Quote": "Each participant was fitted with a Brite23 fNIRS system from Artinis Medical Systems",
+      "Note": "files: 2 <Device> entries (type 3) per file; {'Oxysoft version 3.2.27': 26, 'Oxysoft version 3.2.20': 9}"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
+      "Confidence": "stated",
+      "Source": "scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "Quote": "oxy4 record = uint32 counter + per-device [rx][laser] uint16 + nADC float32",
+      "Note": "channels per file {92: 31, 90: 2, 88: 2}: 92 = 2 devices x 23 channels x 2 wavelengths"
+    },
+    "layout": {
+      "Value": "per sample: uint32 counter, per device [rx][laser] uint16, then 8 ADC float32",
+      "Confidence": "stated",
+      "Source": "a release file (.md)",
+      "Quote": "nRx 14, nTx 44 (totals over 2 devices), nADC 8"
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": 35,
+        "dpf": "per file, per device (header DPF, e.g. 5.76/5.88)"
+      },
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825012/fullTextXML",
+      "Quote": "at a distance of 35 mm",
+      "Note": "DPF values stated in the file headers"
+    }
+  }
+}

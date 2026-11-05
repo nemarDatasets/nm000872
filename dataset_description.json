@@ -1,0 +1,29 @@
+{
+  "Name": "Carry-over effects of inter-brain synchronization in interacting dyads (Shamay-Tsoory et al. 2024)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Markus, Andrey"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/xd9zr7hh3z",
+    "https://data.mendeley.com/datasets/xd9zr7hh3z",
+    "https://doi.org/10.1016/j.isci.2024.108796"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "026490a27f",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/xd9zr7hh3z",
+      "URL": "https://data.mendeley.com/datasets/xd9zr7hh3z"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2024.108796)."
+}
