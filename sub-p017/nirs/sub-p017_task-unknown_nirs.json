@@ -55,5 +55,6 @@
       "Quote": "at a distance of 35 mm",
       "Note": "DPF values stated in the file headers"
     }
-  }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
