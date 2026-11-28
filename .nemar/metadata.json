@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization (fNIRS)",
-  "description": "Dual-brain fNIRS recordings from 34 dyads (couples) collected with Artinis Brite23 devices, accompanying a study of post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This copy is a BIDS-NIRS (SNIRF) conversion of the raw continuous-wave amplitude tables from the public Mendeley Data release. Both members of each dyad are stored in a single recording.",
-  "methods_description": "Hyperscanning fNIRS was recorded with two Artinis Brite23 devices per dyad (OxySoft). Raw light-intensity tables were converted to SNIRF 1.1 continuous-wave amplitude channels without filtering, resampling, or rescaling. Marker codes became stimulus events, and OxySoft no-data values were written as NaN.",
+  "description": "Hyperscanning fNIRS recordings from 34 dyads, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Both members of each dyad were recorded with Artinis Brite23 devices in a single file. The data accompany a study of post-interaction neuroplasticity of inter-brain networks and the development of social relationships, examining carry-over effects of interpersonal synchronization.",
+  "methods_description": "Continuous-wave fNIRS was recorded with two Artinis Brite23 devices per dyad (OxySoft export). Raw light-intensity tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling. OxySoft no-data values were written as NaN, and event markers became stim groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,7 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchronization"
+      "term": "inter-brain synchrony"
     },
     {
       "term": "social interaction"
@@ -70,7 +70,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "1ab2134f4afc71ae29346b6907804090ed46fbc3c024ccc9ac5f25a7eec8b49d"
+  "source_hash": "4f0526a9062d8ecc1759269cce9cd8e4403c346e2c910afee438c1671c1ebe67"
 }
