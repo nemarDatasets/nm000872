@@ -1,5 +1,5 @@
 {
-  "Name": "Carry over effects of synchronization (fNIRS)",
+  "Name": "Carry over effects of synchronization",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -16,7 +16,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "026490a27f",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
     }
   ],
   "SourceDatasets": [
@@ -29,5 +29,5 @@
   "EthicsApprovals": [
     "Institutional Review Board (IRB) at the University of Haifa (approval number 032/18)"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
