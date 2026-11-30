@@ -21,13 +21,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/xd9zr7hh3z",
-      "URL": "https://data.mendeley.com/datasets/xd9zr7hh3z"
+      "DOI": "doi:10.17632/xd9zr7hh3z.1",
+      "URL": "https://data.mendeley.com/datasets/xd9zr7hh3z",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2024.108796).",
   "EthicsApprovals": [
     "Institutional Review Board (IRB) at the University of Haifa (approval number 032/18)"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

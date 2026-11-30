@@ -1,3 +1,12 @@
+1.0.4 2026-11-30
+  - README: what each of the 34 files is (one dyad recording holding both members), which task and baseline periods they contain, and the study design from the paper were documented.
+  - README: sourcedata/ reconciled with the source inventory: 4 of the 6 release files included unchanged, the fNIRS archive and one analysis archive left out by the privacy screen.
+  - SourceDatasets pinned to Mendeley Data version 1 (doi:10.17632/xd9zr7hh3z.1).
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name set to "Carry over effects of synchronization", the title of the upstream record 10.17632/xd9zr7hh3z as its registry gives it (was "Carry over effects of synchronization (fNIRS)"); README title set to match.
