@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Dyadic functional near-infrared spectroscopy (fNIRS) recordings from 34 couples, collected with two Artinis Brite23 devices per recording, studying carry-over effects of interpersonal synchronization on inter-brain networks. The data accompany a study of post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This copy converts the raw continuous-wave amplitude tables to BIDS-NIRS (SNIRF).",
-  "methods_description": "Dyadic fNIRS was recorded with two Artinis Brite23 devices per couple and stored in one OxySoft file per dyad. The exported raw light-intensity tables were converted to SNIRF 1.1 as continuous-wave amplitude channels, without filtering or resampling. Event markers were converted to stim groups.",
+  "description": "Dual-brain fNIRS recordings from 34 dyads (68 participants) collected with two Artinis Brite23 devices, accompanying a study of post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This BIDS-NIRS (SNIRF) release converts the raw OxySoft continuous-wave amplitude recordings from the public Mendeley Data release. Behavioral data and analysis scripts from the original release are provided as sourcedata.",
+  "methods_description": "Simultaneous fNIRS recordings of each dyad were acquired with two Artinis Brite23 devices (23 channels, 2 wavelengths each) using OxySoft. Raw light-intensity tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling. Marker events were converted to stim groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,6 +49,11 @@
       "identifier": "https://nemar.org/dataset/nm000872",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/xd9zr7hh3z.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,5 +78,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "cb719ba48720d358f67c1709328164dbfe65d55bafdaf68c4818ca82cc1e5f5d"
+  "source_hash": "09fc87380b384262695f80dd1c8244b840ef7c8e5d9e0ed1063020c2afc01ce0"
 }
