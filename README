@@ -6,6 +6,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 Behavioral and fNIRS datasets, published in the paper "Post-interaction neuroplasticity of inter-brain networks underlies the development of social
 
+
+## Citation and contact
+
+Markus, Andrey. "Carry over effects of synchronization". https://data.mendeley.com/datasets/xd9zr7hh3z. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:xd9zr7hh3z)
@@ -15,6 +20,17 @@ Behavioral and fNIRS datasets, published in the paper "Post-interaction neuropla
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1016/j.isci.2024.108796 (Post-interaction neuroplasticity of inter-brain networks underlies the development of social relationship) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional Review Board (IRB) at the University of Haifa (approval number 032/18).
+
+
+## At a glance
+
+- 34 participant(s); 34 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -84,7 +100,6 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 100% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout VARIES, 5 outlier recordings.
-- sourcedata/paper/10.1016_j.isci.2024.108796.pdf: open-access PDF of the paper (CC-BY).
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 34 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

@@ -21,7 +21,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/xd9zr7hh3z.1",
+      "DOI": "10.17632/xd9zr7hh3z.1",
       "URL": "https://data.mendeley.com/datasets/xd9zr7hh3z",
       "Version": "1"
     }
@@ -30,5 +30,5 @@
   "EthicsApprovals": [
     "Institutional Review Board (IRB) at the University of Haifa (approval number 032/18)"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }
