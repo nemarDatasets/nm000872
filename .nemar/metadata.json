@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Dual-brain fNIRS recordings from 34 dyads (68 participants) collected with two Artinis Brite23 devices, accompanying a study of post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This BIDS-NIRS (SNIRF) release converts the raw OxySoft continuous-wave amplitude recordings from the public Mendeley Data release. Behavioral data and analysis scripts from the original release are provided as sourcedata.",
-  "methods_description": "Simultaneous fNIRS recordings of each dyad were acquired with two Artinis Brite23 devices (23 channels, 2 wavelengths each) using OxySoft. Raw light-intensity tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling. Marker events were converted to stim groups.",
+  "description": "Dual-person functional near-infrared spectroscopy (fNIRS) recordings from 34 dyads (68 participants) collected to study carry-over effects of interpersonal synchronization. Each recording was made with two Artinis Brite23 devices at 10 Hz, one per dyad member. The data support analysis of post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This release is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data deposit.",
+  "methods_description": "Simultaneous hyperscanning fNIRS recordings of dyads with two Artinis Brite23 devices (23 channels, 2 wavelengths each) sampled at 10 Hz and exported from OxySoft. Raw light-intensity values were converted unchanged to SNIRF continuous-wave amplitude channels. Event markers were converted to stim groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,16 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchrony"
+      "term": "inter-brain synchronization"
     },
     {
       "term": "social interaction"
     },
     {
-      "term": "neuroplasticity"
+      "term": "dyads"
     },
     {
-      "term": "dyads"
+      "term": "neuroplasticity"
     }
   ],
   "related_identifiers": [
@@ -68,8 +68,6 @@
     ".R",
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -78,5 +76,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "09fc87380b384262695f80dd1c8244b840ef7c8e5d9e0ed1063020c2afc01ce0"
+  "source_hash": "1084ae9067d69fbe10da8c2775b2ed40a990573441d0a2a575db2fc5bce03e16"
 }
