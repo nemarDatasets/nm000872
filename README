@@ -9,7 +9,7 @@ Behavioral and fNIRS datasets, published in the paper "Post-interaction neuropla
 
 ## Citation and contact
 
-Markus, Andrey. "Carry over effects of synchronization". https://data.mendeley.com/datasets/xd9zr7hh3z. This deposit is a signal-identical BIDS conversion of that release.
+Markus, Andrey. "Carry over effects of synchronization". https://data.mendeley.com/datasets/xd9zr7hh3z. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ Markus, Andrey. "Carry over effects of synchronization". https://data.mendeley.c
 
 ## At a glance
 
-- 34 participant(s); 34 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 34 participant(s); 34 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
