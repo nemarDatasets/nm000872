@@ -231,7 +231,7 @@ Behavioral and fNIRS datasets, published in the paper "Post-interaction neuropla
   "RecordingDuration": 1166.0,
   "RecordingType": "continuous",
   "Manufacturer": "Artinis Medical Systems",
-  "FactsProvenance": {
+  "MetadataProvenance": {
     "wavelengths": {
       "Value": [
         760.0,

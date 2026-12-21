@@ -1,3 +1,6 @@
+1.0.8	2026-12-21
+  - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.
+
 1.0.7	2026-12-21
   - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
 
