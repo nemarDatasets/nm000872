@@ -13,6 +13,6 @@
  "size_gb": "0.26",
  "n_files": "6",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/xd9zr7hh3z",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Carry over effects of synchronization"
 }

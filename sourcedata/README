@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR copy
 
-## mendeley_xd9zr7hh3z/: the original release, exactly as downloaded
+## mendeley_xd9zr7hh3z/: 4 retained Mendeley Data v1 items (unpacked & screened; 2 archives listed in EXCLUDED.tsv)
 
 - Source: mendeley mendeley:xd9zr7hh3z, DOI https://doi.org/10.17632/xd9zr7hh3z, URL https://data.mendeley.com/datasets/xd9zr7hh3z
 - Title (repository metadata): Carry over effects of synchronization
 - Retrieved: 2026-11-03T21:19:14Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 4 of 6 original files (204,185,788 of 259,088,827 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 4 of 6 original Mendeley Data v1 (`doi:10.17632/xd9zr7hh3z.1`) items retained (`Analysis - Behavior and WTC.R` and the 3 Razer archives `Analysis - Razer CVV`, `Data - Razer - PseudoGroups`, and `Data - Razer - Real Groups`, unpacked in place with `.xlsx` tables converted sheet-by-sheet to `.csv` and 0 non-data plot/image/document files omitted); the other 2 upstream archives (`Data - fNIRS - OXY4.zip`, converted to BIDS SNIRF in `sub-p001..sub-p034`, and `Analysis - Razer task WTC.zip`) were excluded by the privacy screen (`EXCLUDED.tsv`).
 - Checksums: mendeley_xd9zr7hh3z/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 6}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 8 files) are not part of the release and are not included.
 
@@ -19,5 +19,5 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.1016_j.isci.2024.108796.pdf: Post-interaction neuroplasticity of inter-brain networks underlies the development of social relationship (https://doi.org/10.1016/j.isci.2024.108796), publishedVersion (PMC), licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- Article PDF omitted from this deposit; citation and open-access CC-BY provenance for Shamay-Tsoory / Markus et al. (2024, *iScience*, `https://doi.org/10.1016/j.isci.2024.108796`) are recorded in `paper/LICENSE.txt`.
 

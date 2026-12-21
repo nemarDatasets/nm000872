@@ -1,8 +1,8 @@
 # Review packet: mendeley_xd9zr7hh3z
 
 - cid: mendeley:xd9zr7hh3z | family: artinis | census format: artinis; generic:txt | device: Artinis | licence: CC-BY-4.0 | census hours unknown | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_xd9zr7hh3z/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/026490a27f/scripts/fnirs_bids (commit 026490a27f)
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 026490a27f)
 - dataset config: none (template defaults)
 
 ## Gate report
