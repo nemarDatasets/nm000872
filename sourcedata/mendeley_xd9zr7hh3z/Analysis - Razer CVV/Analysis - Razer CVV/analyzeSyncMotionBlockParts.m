@@ -10,7 +10,7 @@ cvv01_lagged = []; allsync = []; perfectsync = []; laggedsync = []; leader1ratio
 set(0,'DefaultTextInterpreter','none')
 dataPath = fullfile(dataFolder, subjsStr);
 
-%dataPath = strcat('C:\Users\suser\OneDrive\Lab\MotionSyncExperiment\subject_', subjsStr);
+%dataPath = strcat('<PATH_TO_DATA>', subjsStr);
 % try
 %     dataPath = fullfile(dataFolder, subjsStr);
 %     %dataPath = strcat('D:\Rotem\OneDrive\Work\HaifaUniversity\Inbar\Data 28.5.19\Razer\', subjsStr);

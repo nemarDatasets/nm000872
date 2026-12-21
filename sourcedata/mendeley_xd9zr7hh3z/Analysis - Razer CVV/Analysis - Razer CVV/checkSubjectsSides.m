@@ -5,7 +5,7 @@ side_1 = "";
 
 set(0,'DefaultTextInterpreter','none')
 
-%dataPath = strcat('C:\Users\suser\OneDrive\Lab\MotionSyncExperiment\subject_', subjsStr);
+%dataPath = strcat('<PATH_TO_DATA>', subjsStr);
 try
     dataPath = strcat('D:\Rotem\OneDrive\Work\HaifaUniversity\Inbar\Data 28.5.19\Razer\', subjsStr);
     cd(dataPath);
