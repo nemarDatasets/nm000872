@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Hyperscanning fNIRS recordings from 34 dyads (68 participants) collected with paired Artinis Brite23 systems, converted to BIDS-NIRS (SNIRF). The dataset accompanies research on carry-over effects of interpersonal synchronization and post-interaction neuroplasticity of inter-brain networks in the development of social relationships.",
-  "methods_description": "Each recording is an Artinis OxySoft (oxy4) file containing both members of a dyad (two devices, 23 channels each, two wavelengths) sampled at 10 Hz. The recordings were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling, and no-data values were written as NaN.",
+  "description": "A dual-brain functional near-infrared spectroscopy (fNIRS) dataset of 34 two-person dyads (68 adults) recorded on two simultaneous Artinis Brite23 systems. Each continuous recording contains a 1-min back-to-back baseline, a 2-min face-to-face movement-synchronization task using Razer Hydra 3-D controllers, and a 1-min post-interaction baseline. The data support investigation of carry-over effects of interpersonal synchronization on inter-brain networks. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, with behavioral source data retained.",
+  "methods_description": "Dyads were recorded with two Artinis Brite23 fNIRS devices (23 channels each, 760 and 850 nm) at 10 Hz. Recordings comprised a 1-min back-to-back PRE baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra controllers, and a 1-min back-to-back POST baseline. Original OxySoft .oxy4 files were converted to SNIRF raw continuous-wave amplitude without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,7 @@
       "term": "social interaction"
     },
     {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+      "term": "neuroplasticity"
     },
     {
       "term": "dyads"
@@ -65,20 +62,26 @@
     "nirs"
   ],
   "sizes": [
-    "824 MB (74 files)"
+    "943 MB (80 files)"
   ],
   "formats": [
+    ". 101__04-Jun-2019",
+    ". 101__05-Jun-2019",
+    ". 101__29-May-2019",
+    ". 102__04-Jun-2019",
+    ". 102__05-Jun-2019",
+    ". 102__29-May-2019",
     ".R",
     ".html",
     ".json",
+    ".m",
     ".md",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "fced4d6ba87b88ca7e40bad3d4b03145c42de07722d62fee746411d1bb0f78d2"
+  "source_hash": "3905b915cc4df4a625bd3c3a5fd0e34feb8772b49a6020ddee62a4fa0d774f45"
 }
