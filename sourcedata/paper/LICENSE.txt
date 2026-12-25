@@ -1,9 +1,0 @@
-Paper: Post-interaction neuroplasticity of inter-brain networks underlies the development of social relationship
-DOI: https://doi.org/10.1016/j.isci.2024.108796
-Journal / year: iScience 2024
-Note: Article PDF omitted from this deposit; open-access license metadata retained for provenance.
-Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC10825012.1/PMC10825012.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC10825012.1/PMC10825012.1.pdf)
-Version: publishedVersion (PMC)
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC10825012.1/PMC10825012.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T20:54:03Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
