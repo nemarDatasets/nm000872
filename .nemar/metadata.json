@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Dual-brain fNIRS recordings from 34 interacting dyads (68 adults) performing a face-to-face movement-synchronization task with Razer Hydra 3-D controllers. Each continuous recording includes a 1-min back-to-back baseline before the task (PRE), a 2-min synchronization task, and a 1-min back-to-back baseline after it (POST). The aim is to examine post-interaction carry-over effects on inter-brain networks. Data were recorded with two simultaneous Artinis Brite23 systems and converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release.",
-  "methods_description": "Continuous dual-device fNIRS recordings were acquired with two Artinis Brite23 systems (23 channels each, 760 and 850 nm) at 10 Hz. Dyads completed a 1-min PRE baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra controllers, and a 1-min POST baseline. Original OxySoft .oxy4 files were converted to SNIRF raw continuous-wave amplitude data with no filtering or resampling.",
+  "description": "Dual-person fNIRS hyperscanning recordings from 34 dyads (68 adults) performing a face-to-face movement-synchronization task with Razer Hydra 3-D controllers. Each continuous recording includes a back-to-back pre-interaction baseline, the synchronization task, and a post-interaction baseline, in order to study carry-over effects of synchronization on inter-brain networks. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Two simultaneous Artinis Brite23 fNIRS systems (23 channels each, 760 and 850 nm) recorded at 10 Hz. Each session comprised a 1-min back-to-back PRE baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra controllers, and a 1-min back-to-back POST baseline. Raw OxySoft .oxy4 files were converted to SNIRF continuous-wave amplitude data without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "movement synchronization"
     },
     {
-      "term": "neuroplasticity"
+      "term": "dyads"
     }
   ],
   "related_identifiers": [
@@ -65,16 +65,8 @@
     "943 MB (80 files)"
   ],
   "formats": [
-    ". 101__04-Jun-2019",
-    ". 101__05-Jun-2019",
-    ". 101__29-May-2019",
-    ". 102__04-Jun-2019",
-    ". 102__05-Jun-2019",
-    ". 102__29-May-2019",
-    ".R",
     ".html",
     ".json",
-    ".m",
     ".md",
     ".py",
     ".sh",
@@ -83,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d738ce7e99cfd8980f10658fdf7e20a87e46e41a28a060401a0c769ea60d3ec5"
+  "source_hash": "baf8db0a4474b74518b4a0fa6dc08d5e859836570afb52147ac8a4940b2e5335"
 }
