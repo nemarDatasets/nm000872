@@ -119,3 +119,8 @@ Acquisition facts that the recording files do not state, with where each value c
 - `derivatives/neuralreport/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `code/`: BIDS conversion, processing, quality-control, and verification scripts/reports (`code/README`, `code/conversion/`, `code/facts.json`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/summary.json`).
 - `sourcedata/`: 4 retained Mendeley v1 items under `upstream release metadata (sourcedata/ removed)` (`Analysis - Behavior and WTC.R` plus unpacked `Analysis - Razer CVV/`, `Data - Razer - PseudoGroups/`, and `Data - Razer - Real Groups/`), `MANIFEST.tsv`, `EXCLUDED.tsv`, `upstream release metadata (sourcedata/ removed)`, `upstream release metadata (sourcedata/ removed)`, and `upstream release metadata (sourcedata/ removed)` (457 files total).
+
+
+## Channel counts
+
+Verified across all 34 `*_channels.tsv` files: 31 runs contain 92 channels and 3 runs contain 88 channels.
