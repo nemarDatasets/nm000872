@@ -7,7 +7,7 @@
 
 1.0.6	2026-12-20
   - Clarified study design and recording structure throughout README: each of the 34 SNIRF files (sub-p001 to sub-p034) is one continuous dual-device dyad session (68 participants, two Artinis Brite23 devices at 10 Hz, 92/90/88 channels per file) spanning the 1-min PRE baseline, 2-min Razer Hydra dyadic movement-synchronization task, and 1-min POST baseline (doi:10.1016/j.isci.2024.108796).
-  - Unpacked the 3 retained Razer archives in sourcedata/mendeley_xd9zr7hh3z/ in place (converting .xlsx sheets losslessly to .csv and omitting non-data plot/image files), removed offline sourcedata/subject_map.tsv crosswalk, and reconciled README and sourcedata/README against the exact 6-file Mendeley Data v1 (doi:10.17632/xd9zr7hh3z.1, Version '1') inventory and EXCLUDED.tsv.
+  - Unpacked the 3 retained Razer archives in upstream release metadata (sourcedata/ removed) in place (converting .xlsx sheets losslessly to .csv and omitting non-data plot/image files), removed offline upstream release metadata (sourcedata/ removed) crosswalk, and reconciled README and upstream release metadata (sourcedata/ removed) against the exact 6-file Mendeley Data v1 (doi:10.17632/xd9zr7hh3z.1, Version '1') inventory and EXCLUDED.tsv.
   - Wrote official CC-BY-4.0 LICENSE, removed stale unconfirmed-license text, scrubbed workstation/cluster paths in code/ to <PATH_TO_DATA>, and added Directory layout.
 
 1.0.5	2026-12-12
@@ -16,15 +16,15 @@
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1016_j.isci.2024.108796.pdf from README.
+  - Enrichment: removed stale file reference upstream release metadata (sourcedata/ removed) from README.
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
 1.0.4	2026-11-30
   - README: what each of the 34 files is (one dyad recording holding both members), which task and baseline periods they contain, and the study design from the paper were documented.
   - README: sourcedata/ reconciled with the source inventory: 4 of the 6 release files included unchanged, the fNIRS archive and one analysis archive left out by the privacy screen.
   - SourceDatasets pinned to Mendeley Data version 1 (doi:10.17632/xd9zr7hh3z.1).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included). (file subsequently removed for public BIDS privacy)
-  - sourcedata/README: heading no longer calls this copy private.
+  - README: the mapping from source codes to BIDS labels is stated to be in upstream release metadata (sourcedata/ removed) (it said the mapping was not included). (file subsequently removed for public BIDS privacy)
+  - upstream release metadata (sourcedata/ removed): heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
@@ -40,9 +40,9 @@
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (4 files, 204,185,788 bytes; 2 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (4 files, 204,185,788 bytes; 2 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (upstream release metadata (sourcedata/ removed)).
   - code/ added: converter snapshot 026490a27f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - upstream release metadata (sourcedata/ removed) added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check OK (raw (note): 100% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout VARIES, 5 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
