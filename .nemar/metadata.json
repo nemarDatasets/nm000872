@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Dual-device fNIRS hyperscanning recordings from 34 dyads (68 adults) who performed a face-to-face movement-synchronization task with Razer Hydra 3-D controllers. Each recording includes back-to-back non-interactive PRE and POST baselines. The data were collected to study post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "Two simultaneous Artinis Brite23 systems (23 channels each, 760 and 850 nm) recorded continuous-wave fNIRS at 10 Hz. Each session comprised a 1-min back-to-back PRE baseline, a 2-min face-to-face movement-synchronization task, and a 1-min back-to-back POST baseline. Original OxySoft .oxy4 files were converted to SNIRF raw CW amplitude without filtering or resampling.",
+  "description": "Dual-device fNIRS hyperscanning recordings from 34 dyads (68 adults) who took part in a face-to-face movement-synchronization task with a 3-D controller. Each continuous recording includes a 1-min back-to-back baseline before the task and another after it, which allows study of carry-over effects of synchronization on inter-brain networks and social relationship development. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "Two simultaneous Artinis Brite23 systems (23 channels each, 760 and 850 nm) recorded at 10 Hz. Each session comprised a 1-min back-to-back pre-task baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra 3-D controllers, and a 1-min back-to-back post-task baseline. Raw OxySoft .oxy4 files were converted to SNIRF continuous-wave amplitude data without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,13 +17,13 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchrony"
+      "term": "inter-brain synchronization"
     },
     {
       "term": "social interaction"
     },
     {
-      "term": "movement synchronization"
+      "term": "neuroplasticity"
     },
     {
       "term": "dyads"
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "64e44ead29b80390713872e8650b420178f8726a3c3ab918cb25cd695dd74dbf"
+  "source_hash": "cf6ffbd99185fbbbe6b8772243d5b79de5ef8b190e833c847670be1dcd5e9d51"
 }
