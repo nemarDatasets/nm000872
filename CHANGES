@@ -1,3 +1,6 @@
+1.0.11	2026-12-26
+	- Clarified in README At a glance that the ~18 min average recording duration (10.201 h total) includes surrounding unsegmented setup/instruction/transition intervals around the 4-min PRE/task/POST protocol.
+
 1.0.10	2026-12-26
 	- Removed remaining README references to retained source folders, exclusion lists, and reproducing from sourcedata/ after removal of the original sourcedata/ directory.
 
