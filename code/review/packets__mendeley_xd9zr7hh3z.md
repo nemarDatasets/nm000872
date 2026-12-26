@@ -199,7 +199,7 @@ Behavioral and fNIRS datasets, published in the paper "Post-interaction neuropla
 
 - Recordings converted: 34 of 34 selected (table files in the release); subjects: 34; total duration: 10.201 h.
 - fNIRS recording files found by the census, by format: {'table': 34}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 66, 'png': 11, 'xlsx': 7, 'mat': 2, 'html': 2, 'bnm': 2, 'oxy4': 1, 'r': 1, 'csv': 1, 'dat': 1, ' 101__04-jun-2019': 1, ' 101__05-jun-2019': 1, ' 101__29-may-2019': 1, ' 102__04-jun-2019': 1, ' 102__05-jun-2019': 1, ' 102__29-may-2019': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'m': 66, 'png': 11, 'xlsx': 7, 'mat': 2, 'html': 2, 'bnm': 2, 'oxy4': 1, 'r': 1, 'csv': 1, 'dat': 1, 'no file type (name ends in a participant number and a date)': 6}. They stay available from the source repository.
 - Not converted: Razer behavioral zips, R analysis scripts, WTC analysis outputs.
 - Tasks (BIDS task labels): unknown.
 - Device (census): Artinis.
