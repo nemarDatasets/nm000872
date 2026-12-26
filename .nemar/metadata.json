@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization",
-  "description": "Dual-brain fNIRS dataset of 34 two-person dyads (68 adults) recorded with two simultaneous Artinis Brite23 systems at 10 Hz. Each continuous recording covers a 1-minute back-to-back baseline, a 2-minute face-to-face movement-synchronization task using Razer Hydra 3-D controllers, and a 1-minute post-interaction baseline. The data support investigation of carry-over effects of synchronization and post-interaction neuroplasticity of inter-brain networks. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Two participants in each dyad were recorded simultaneously with two Artinis Brite23 fNIRS devices (23 channels each, 760 and 850 nm, 10 Hz). Each recording comprised a 1-min back-to-back PRE baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra 3-D controllers, and a 1-min back-to-back POST baseline. Raw OxySoft .oxy4 files were converted to SNIRF 1.1 continuous-wave amplitude data without filtering or resampling.",
+  "description": "Dual-brain fNIRS recordings from 34 dyads (68 adults) who performed a face-to-face movement-synchronization task with Razer Hydra 3-D controllers. Each continuous recording covers a 1-min back-to-back baseline before the task, the 2-min synchronization task, and a 1-min back-to-back baseline after it. The data were collected to study post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Two Artinis Brite23 fNIRS systems recorded simultaneously at 10 Hz, each with 23 channels at 760 and 850 nm. Raw continuous-wave Artinis OxySoft .oxy4 recordings were converted to SNIRF 1.1 as raw CW amplitude without filtering, resampling or rescaling. Behavioral data from the Razer movement task are included as upstream metadata.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,7 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchronization"
+      "term": "inter-brain synchrony"
     },
     {
       "term": "social interaction"
@@ -26,7 +26,7 @@
       "term": "movement synchronization"
     },
     {
-      "term": "SNIRF"
+      "term": "dyads"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "367c8959051eb41acc12f435c7dd8463994a204735f845009156bfb7e28066ff"
+  "source_hash": "b53a8af8a56f31fd1a130dee5b2d3e6d57869b62e0861f3f984d477320f2c151"
 }
