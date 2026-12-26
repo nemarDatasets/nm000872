@@ -38,7 +38,7 @@ Markus, Andrey. "Carry over effects of synchronization". https://data.mendeley.c
 
 - Recordings converted: 34 continuous dyad `.oxy4` recordings converted to SNIRF (out of 35 `.oxy4` files in the upstream Mendeley Data v1 release `doi:10.17632/xd9zr7hh3z.1`; couple 24's 9.3 s mostly-missing file was omitted — see Known gaps); 34 BIDS dyad directories (`sub-p001` to `sub-p034`, 68 participants); per-recording channel counts: 92 channels (31 runs) and 88 channels (3 runs) at 10 Hz; total duration: 10.201 h.
 - Upstream fNIRS format: Artinis OxySoft `.oxy4` dual-device recordings (34 converted to SNIRF 1.1 raw CW light-intensity `NIRSCWAMPLITUDE`).
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 66, 'png': 11, 'xlsx': 7, 'mat': 2, 'html': 2, 'bnm': 2, 'oxy4': 1, 'r': 1, 'csv': 1, 'dat': 1, ' 101__04-jun-2019': 1, ' 101__05-jun-2019': 1, ' 101__29-may-2019': 1, ' 102__04-jun-2019': 1, ' 102__05-jun-2019': 1, ' 102__29-may-2019': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'m': 66, 'png': 11, 'xlsx': 7, 'mat': 2, 'html': 2, 'bnm': 2, 'oxy4': 1, 'r': 1, 'csv': 1, 'dat': 1, 'no file type (name ends in a participant number and a date)': 6}. They stay available from the source repository.
 - Tasks (BIDS task labels): unknown.
 - Device (census): Artinis.
 - Signal type (census): raw (Artinis OxySoft .oxy).
