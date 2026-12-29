@@ -170,7 +170,7 @@ sub-p034
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   }
 }
 
@@ -179,7 +179,7 @@ sub-p034
 ```
 # Carry over effects of synchronization (fNIRS)
 
-NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -214,10 +214,10 @@ Behavioral and fNIRS datasets, published in the paper "Post-interaction neuropla
 ## Conversion
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels are neutral codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 34 of 34 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: 1 receiver/laser pair(s) hold one constant value over all 9005 samples (not measured; OxySoft wrote no fill value) and are not written; 10682 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 5083 samples have every measured pair missing; 125725 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 7287 samples have every measured pair missing; 1335 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 8806 samples have every measured pair missing; 142724 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 24423 samples have every measured pair missing; 15870 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 9005 samples have every measured pair missing; 185002 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 74 of 12164 samples have every measured pair missing; 18736 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 0 of 12088 samples have every measured pair missing; 1992 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 7627 samples have every measured pair missing; 2 receiver/laser pair(s) hold one constant value over all 10714 samples (not measured; OxySoft wrote no fill value) and are not written; 2 receiver/laser pair(s) hold one constant value over all 6052 samples (not measured; OxySoft wrote no fill value) and are not written; 2 receiver/laser value(s) whose partner laser of the same source is not measured are left out (a channel needs both wavelengths); 20934 sample value(s) of measured receiver/laser pairs hold the OxySoft no-data value 19265 and are written as NaN (missing); 1 of 11660 samples have every measured pair missing; 216 receiver/laser pair(s) hold one constant value over all 11078 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 11564 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 14525 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 14750 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 19415 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 6906 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 7287 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one constant value over all 7474 samples (not measured; OxySoft wrote no fill value) and are not written; 216 receiver/laser pair(s) hold one consta
 ```
 ## sample sub-p001/nirs/sub-p001_task-unknown_nirs.json

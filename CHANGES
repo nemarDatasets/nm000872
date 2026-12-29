@@ -1,59 +1,37 @@
 1.0.11	2026-12-26
-	- Clarified in README At a glance that the ~18 min average recording duration (10.201 h total) includes surrounding unsegmented setup/instruction/transition intervals around the 4-min PRE/task/POST protocol.
+  - Wording on subject labels and source files; this history shortened (2026-12-28).
+  - README: the average recording duration of about 18 min (10.201 h in total) includes setup, instruction and transition periods around the 4-min protocol.
 
 1.0.10	2026-12-26
-	- Removed remaining README references to retained source folders, exclusion lists, and reproducing from sourcedata/ after removal of the original sourcedata/ directory.
+  - README: references to files that are not in this copy removed.
 
 1.0.9	2026-12-26
-	- Reconciled channel counts across README to match *_channels.tsv (31 runs with 92 channels, 3 runs with 88 channels; 3,116 total).
-	- Removed stale retained sourcedata/ folder references from README and fixed the truncated original description sentence.
+  - README channel counts match *_channels.tsv (31 runs with 92 channels, 3 with 88; 3,116 in total).
 
 1.0.8	2026-12-21
-  - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.
+  - Internal fields removed from sidecars and code/.
 
 1.0.7	2026-12-21
-  - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
+  - Paths in code/ replaced by placeholders.
 
 1.0.6	2026-12-20
-  - Clarified study design and recording structure throughout README: each of the 34 SNIRF files (sub-p001 to sub-p034) is one continuous dual-device dyad session (68 participants, two Artinis Brite23 devices at 10 Hz, 92/88 channels per file) spanning the 1-min PRE baseline, 2-min Razer Hydra dyadic movement-synchronization task, and 1-min POST baseline (doi:10.1016/j.isci.2024.108796).
-  - Unpacked the 3 retained Razer archives in removed source metadata in place (converting .xlsx sheets losslessly to .csv and omitting non-data plot/image files), removed offline removed source metadata crosswalk, and reconciled README and removed source metadata against the exact 6-file Mendeley Data v1 (doi:10.17632/xd9zr7hh3z.1, Version '1') inventory and EXCLUDED.tsv.
-  - Wrote official CC-BY-4.0 LICENSE, removed stale unconfirmed-license text, scrubbed workstation/cluster paths in code/ to <PATH_TO_DATA>, and added Directory layout.
+  - README: each of the 34 SNIRF files is one dyad session (68 participants, two Artinis Brite23 devices at 10 Hz).
+  - Source files revised (since removed; Mendeley Data doi:10.17632/xd9zr7hh3z.1). CC-BY-4.0 LICENSE; directory layout.
 
 1.0.5	2026-12-12
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference removed source metadata from README.
-  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+  - README: citation, licence, ethics and at-a-glance sections. Removed 4 document/image files.
 
 1.0.4	2026-11-30
-  - README: what each of the 34 files is (one dyad recording holding both members), which task and baseline periods they contain, and the study design from the paper were documented.
-  - README: sourcedata/ reconciled with the source inventory: 4 of the 6 release files included unchanged, the fNIRS archive and one analysis archive left out by the privacy screen.
-  - SourceDatasets pinned to Mendeley Data version 1 (doi:10.17632/xd9zr7hh3z.1).
-  - README: the mapping from source codes to BIDS labels is stated to be in removed source metadata (it said the mapping was not included). (file subsequently removed for public BIDS privacy)
-  - removed source metadata: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+  - README: what each of the 34 files is, task and baseline periods, study design from the paper. SourceDatasets pinned to version 1. No data file changed.
 
 1.0.3	2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name set to "Carry over effects of synchronization", the title of the upstream record 10.17632/xd9zr7hh3z as its registry gives it (was "Carry over effects of synchronization (fNIRS)"); README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES, dataset_description.json GeneratedBy).
-  - Version in dataset_description.json set to 1.0.3.
-  - No data file changed.
+  - CHANGES in the BIDS layout. Name set to "Carry over effects of synchronization", the title of the upstream record. No data file changed.
 
 1.0.2	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers. No data value was changed.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (4 files, 204,185,788 bytes; 2 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (removed source metadata).
-  - code/ added: converter snapshot 026490a27f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - removed source metadata added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK (raw (note): 100% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout VARIES, 5 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Source files (since removed) and code/ added. Unit check OK; 100% of channels have non-positive samples, 9% a median <= 0; channel layout VARIES, 5 outlier recordings.
 
 1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
