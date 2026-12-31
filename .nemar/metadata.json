@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Carry over effects of synchronization: fNIRS hyperscanning of 34 adult dyads before, during and after a movement synchronization task",
-  "description": "This dataset contains fNIRS hyperscanning recordings from 34 adult dyads (68 participants) collected before, during and after a face-to-face movement synchronization task. Each continuous dual-device recording includes a back-to-back non-interactive baseline, a 2-minute synchronization task using 3-D controllers, and a post-interaction baseline. It was released to study carry-over effects of synchronization on inter-brain networks, and is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "Two simultaneous Artinis Brite23 fNIRS systems (23 channels each, 760 and 850 nm) recorded at 10 Hz. Each dyad completed a 1-min back-to-back PRE baseline, a 2-min face-to-face movement synchronization task using Razer Hydra 3-D controllers, and a 1-min back-to-back POST baseline. Raw OxySoft .oxy4 files were converted to SNIRF continuous-wave amplitude data without filtering or resampling.",
+  "description": "fNIRS hyperscanning recordings from 34 adult dyads (68 participants) performing a face-to-face movement synchronization task, with back-to-back non-interactive baselines recorded before and after the task. The data were collected with two simultaneous Artinis Brite23 systems to study carry-over effects of synchronization on inter-brain networks and the development of social relationships. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "Dual-device continuous-wave fNIRS was recorded at 10 Hz on two Artinis Brite23 systems (23 channels each, wavelengths 760 and 850 nm). Each recording includes a 1-min back-to-back PRE baseline, a 2-min face-to-face movement-synchronization task using Razer Hydra 3-D controllers, and a 1-min back-to-back POST baseline. Original OxySoft .oxy4 files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "inter-brain networks"
     },
     {
-      "term": "dyads"
+      "term": "social interaction"
     },
     {
-      "term": "social interaction"
+      "term": "dyads"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "97f8472739af36a81699c29914ff3a73447f76cf0ef4e2202b0bd7eaf74af7cc"
+  "source_hash": "3b923310efca1db1e85f3414bd738e62d02634d866d4c78a4b5369d5a57ac4d4"
 }
