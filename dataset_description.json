@@ -30,5 +30,6 @@
   "EthicsApprovals": [
     "Institutional Review Board (IRB) at the University of Haifa (approval number 032/18)"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.12",
+  "DatasetDOI": "10.82901/nemar.nm000872"
 }
