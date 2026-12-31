@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Carry over effects of synchronization",
-  "description": "This dataset contains dual-device fNIRS hyperscanning recordings from 34 dyads (68 adults) who took part in a face-to-face movement-synchronization task. Each recording spans a back-to-back baseline before the interaction, a 2-minute synchronization task using a Razer Hydra 3-D controller, and a baseline after the interaction. It was collected to study post-interaction neuroplasticity of inter-brain networks and the development of social relationships. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Two Artinis Brite23 fNIRS systems recorded simultaneously at 10 Hz, each with 23 channels at 760 and 850 nm. The paradigm comprised a 1-min PRE baseline, a 2-min face-to-face movement-synchronization task with Razer Hydra controllers, and a 1-min POST baseline. Raw OxySoft .oxy4 recordings were converted to SNIRF continuous-wave amplitude data without filtering or resampling.",
+  "title": "Carry over effects of synchronization: fNIRS hyperscanning of 34 adult dyads before, during and after a movement synchronization task",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 34 adult dyads (68 participants) collected before, during and after a face-to-face movement synchronization task. Each continuous dual-device recording includes a back-to-back non-interactive baseline, a 2-minute synchronization task using 3-D controllers, and a post-interaction baseline. It was released to study carry-over effects of synchronization on inter-brain networks, and is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "Two simultaneous Artinis Brite23 fNIRS systems (23 channels each, 760 and 850 nm) recorded at 10 Hz. Each dyad completed a 1-min back-to-back PRE baseline, a 2-min face-to-face movement synchronization task using Razer Hydra 3-D controllers, and a 1-min back-to-back POST baseline. Raw OxySoft .oxy4 files were converted to SNIRF continuous-wave amplitude data without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,19 +17,16 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchrony"
+      "term": "interpersonal synchronization"
+    },
+    {
+      "term": "inter-brain networks"
+    },
+    {
+      "term": "dyads"
     },
     {
       "term": "social interaction"
-    },
-    {
-      "term": "movement synchronization"
-    },
-    {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     }
   ],
   "related_identifiers": [
@@ -65,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "824 MB (73 files)"
+    "313 MB (35 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bebd50d8b5cc89033b3c92c2a30a1c2aba3df79ce054a6ee8ecfe0d22bd729ee"
+  "source_hash": "97f8472739af36a81699c29914ff3a73447f76cf0ef4e2202b0bd7eaf74af7cc"
 }
