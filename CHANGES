@@ -1,3 +1,6 @@
+1.0.12	2026-12-30
+  - Name and README title: added a description of the recordings to the title of the source. No recording, channel or event file changed.
+
 1.0.11	2026-12-26
   - Wording on subject labels and source files; this history shortened (2026-12-28).
   - README: the average recording duration of about 18 min (10.201 h in total) includes setup, instruction and transition periods around the 4-min protocol.
